@@ -26,8 +26,8 @@ export function TopPicksSection() {
 
       <div className="relative w-full aspect-[4/3] md:aspect-[21/9] overflow-hidden">
         <Image
-          src="/images/campaigns/pexels-montage-art-media-3910955-6705270.jpg"
-          alt="Top picks — embroidered white kurti, garden editorial"
+          src="/images/Original-images/description-page-main-images/brown-suit-description-page-main-image.png"
+          alt="Model in maroon embroidered suit in garden setting — Copperz top picks"
           fill
           sizes="100vw"
           className="object-cover"

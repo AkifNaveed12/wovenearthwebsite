@@ -26,12 +26,12 @@ export function BestsellersSection() {
 
       <div className="relative w-full aspect-[4/3] md:aspect-[21/9] overflow-hidden">
         <Image
-          src="/images/campaigns/nav-kurtis.jpg"
-          alt="Bestsellers — Wovenearth kurtis editorial"
+          src="/images/Original-images/description-page-main-images/blue-suit-description-page-main-image.png"
+          alt="Model in royal blue embroidered co-ord — Copperz bestsellers"
           fill
           sizes="100vw"
           className="object-cover"
-          style={{ objectPosition: "50% 20%" }}
+          style={{ objectPosition: "50% 15%" }}
         />
         <div className="absolute inset-0 bg-black/15 flex items-end justify-center pb-10">
           <Link

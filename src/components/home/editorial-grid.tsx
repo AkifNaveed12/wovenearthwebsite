@@ -3,27 +3,29 @@
 import Image from "next/image";
 import Link from "next/link";
 
+const BASE = "/images/Original-images/5_look_original_product_images_set";
+
 const PORTRAIT_COLS = [
   {
-    src: "/images/campaigns/pexels-fahadputhawala-33335070.jpg",
-    alt: "Model in dark kurti at heritage archway",
+    src: `${BASE}/01_black_magenta/01_hero_editorial.jpg`,
+    alt: "Black khaddar suit with hot pink embroidery — Copperz",
     label: "Kurtis",
     href: "/collections/kurtis",
-    focal: "50% 10%",
+    focal: "50% 30%",
   },
   {
-    src: "/images/campaigns/pexels-divyam-arora-260498068-31310996.jpg",
-    alt: "Model in floral kurti against saffron wall",
-    label: "Printed",
-    href: "/collections/printed",
-    focal: "60% 15%",
-  },
-  {
-    src: "/images/campaigns/pexels-montage-art-media-3910955-6705270.jpg",
-    alt: "Model in embroidered white kurti in garden",
+    src: `${BASE}/04_maroon_cream/01_hero_editorial.jpg`,
+    alt: "Maroon suit with gold embroidery — Copperz",
     label: "Embroidered",
     href: "/collections/embroidered",
-    focal: "50% 10%",
+    focal: "50% 30%",
+  },
+  {
+    src: `${BASE}/05_deep_brown_dupatta/01_hero_editorial.jpg`,
+    alt: "Deep brown 3-piece suit with gold embroidery and dupatta — Copperz",
+    label: "3-Piece Sets",
+    href: "/collections/three-piece",
+    focal: "50% 30%",
   },
 ];
 
@@ -58,12 +60,12 @@ export function EditorialGrid() {
       {/* Row 2: single full-width editorial image */}
       <div className="relative w-full aspect-[4/3] md:aspect-[21/8] overflow-hidden">
         <Image
-          src="/images/campaigns/pexels-dhanno-20777205.jpg"
-          alt="Two models in embroidered suits — Wovenearth editorial"
+          src="/images/Original-images/hero/brown-suit-hero-image-2.png"
+          alt="Model in deep brown embroidered suit at golden hour — Copperz"
           fill
           sizes="100vw"
           className="object-cover"
-          style={{ objectPosition: "50% 15%" }}
+          style={{ objectPosition: "50% 20%" }}
         />
         <div className="absolute inset-0 bg-black/25 flex items-center justify-center">
           <div className="text-center px-6">
@@ -84,44 +86,26 @@ export function EditorialGrid() {
         </div>
       </div>
 
-      {/* Row 3: image | video | image (1:2:1) — all three panels same height */}
-      <div
-        className="flex gap-0.5"
-        style={{ height: "clamp(480px, 80vh, 860px)" }}
-      >
-        {/* Left image */}
-        <div className="hidden md:block relative flex-1 overflow-hidden">
+      {/* Row 3: 2 portrait editorial panels */}
+      <div className="grid grid-cols-2 gap-0.5" style={{ height: "clamp(480px, 60vh, 720px)" }}>
+        <div className="relative overflow-hidden">
           <Image
-            src="/images/campaigns/pexels-khezez-23490256.jpg"
-            alt="Model in grey embroidered suit"
+            src={`${BASE}/02_sage_red/01_hero_editorial.jpg`}
+            alt="Sage green suit with red embroidery — Copperz"
             fill
-            sizes="25vw"
+            sizes="50vw"
             className="object-cover"
-            style={{ objectPosition: "50% 15%" }}
+            style={{ objectPosition: "50% 30%" }}
           />
         </div>
-
-        {/* Center video — object-cover fills the cell, no bars */}
-        <div className="relative flex-[2] overflow-hidden">
-          <video
-            src="/hero-inspired-reel/middle-reel.mp4"
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="absolute inset-0 w-full h-full object-cover"
-          />
-        </div>
-
-        {/* Right image */}
-        <div className="hidden md:block relative flex-1 overflow-hidden">
+        <div className="relative overflow-hidden">
           <Image
-            src="/images/campaigns/nav-two-piece-suit.jpg"
-            alt="Wovenearth 2-piece suits editorial"
+            src={`${BASE}/03_royal_blue_red/01_hero_editorial.jpg`}
+            alt="Royal blue suit with red embroidery — Copperz"
             fill
-            sizes="25vw"
+            sizes="50vw"
             className="object-cover"
-            style={{ objectPosition: "50% 15%" }}
+            style={{ objectPosition: "50% 30%" }}
           />
         </div>
       </div>
