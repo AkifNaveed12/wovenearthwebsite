@@ -18,7 +18,7 @@ const SLIDES = [
   {
     src: "/images/Original-images/hero/brown-suit-hero-image.png",
     alt: "Model in maroon embroidered suit with dupatta by the river — Copperz",
-    focal: "50% center",
+    focal: "50% 15%",
     eyebrow: "SIGNATURE COLLECTION",
     heading: "Every stitch,\na story.",
     sub: "Rich embroidery on premium khaddar — occasion wear that endures.",

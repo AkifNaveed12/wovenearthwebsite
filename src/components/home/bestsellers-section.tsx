@@ -31,7 +31,7 @@ export function BestsellersSection() {
           fill
           sizes="100vw"
           className="object-cover"
-          style={{ objectPosition: "50% 15%" }}
+          style={{ objectPosition: "50% 10%" }}
         />
         <div className="absolute inset-0 bg-black/15 flex items-end justify-center pb-10">
           <Link
