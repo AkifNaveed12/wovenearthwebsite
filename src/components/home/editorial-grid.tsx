@@ -60,12 +60,12 @@ export function EditorialGrid() {
       {/* Row 2: single full-width editorial image */}
       <div className="relative w-full aspect-[4/3] md:aspect-[21/8] overflow-hidden">
         <Image
-          src="/images/Original-images/hero/brown-suit-hero-image-2.png"
-          alt="Model in deep brown embroidered suit at golden hour — Copperz"
+          src="/images/hero/Impressionist Bouquet and Cobalt Embroidered Dress (1).png"
+          alt="Impressionist bouquet with cobalt embroidered dress — Wovenearth"
           fill
           sizes="100vw"
           className="object-cover"
-          style={{ objectPosition: "50% 20%" }}
+          style={{ objectPosition: "50% 30%" }}
         />
         <div className="absolute inset-0 bg-black/25 flex items-center justify-center">
           <div className="text-center px-6">

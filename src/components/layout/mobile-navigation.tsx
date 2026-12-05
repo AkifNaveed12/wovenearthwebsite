@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { X, ChevronDown, Menu, Search, Heart, ShoppingBag } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { navigationItems } from "@/config/navigation";
@@ -69,12 +70,8 @@ export function MobileNavigation() {
       {/* ── Mobile header bar ─────────────────────────── */}
       <div className="flex lg:hidden h-[var(--header-height)] items-center justify-between w-full">
         {/* Logo */}
-        <Link
-          href="/"
-          aria-label={`${siteConfig.name} — home`}
-          className="text-lg font-bold tracking-[0.18em] text-[var(--color-text-primary)]"
-        >
-          {siteConfig.name}
+        <Link href="/" aria-label={`${siteConfig.name} — home`} className="block">
+          <Image src="/logo.png" alt={siteConfig.name} height={44} width={44} className="object-contain" style={{ mixBlendMode: "multiply" }} priority />
         </Link>
 
         {/* Utility icons + hamburger */}

@@ -1,0 +1,39 @@
+# Wovenearth — Contemporary Women's Wear
+
+> Handcrafted kurtis and embroidered suits made with intention.
+
+## About
+
+Wovenearth is a Pakistani women's fashion brand specialising in
+hand-embroidered kurtis and 2–3 piece suits crafted in premium khaddar
+and cotton lawn. Every piece is designed for effortless everyday elegance.
+
+## Products
+
+- Black & Pink Embroidered 2-Piece — Khaddar, Rs. 5,900
+- Sage & Red Embroidered 2-Piece — Cotton Lawn, Rs. 5,500
+- Royal Blue Embroidered 2-Piece — Khaddar, Rs. 6,200
+- Maroon & Gold Embroidered 2-Piece — Khaddar, Rs. 6,800
+- Deep Brown Embroidered 3-Piece — Khaddar, Rs. 8,500
+
+## Site Structure
+
+- / — homepage with hero, editorial grid, new arrivals
+- /new-arrivals — latest pieces
+- /collections — full product catalogue
+- /collections/kurtis — kurti range
+- /collections/two-piece-suits — 2-piece sets
+- /collections/three-piece — 3-piece sets
+- /products/[slug] — individual product detail pages
+- /cart — shopping bag
+- /checkout — payment via Easypaisa, JazzCash, SadaPay, NayaPay, Bank Transfer + WhatsApp order flow
+
+## Ordering
+
+Orders are placed via WhatsApp. Customers choose a payment method,
+transfer the amount, then share a screenshot in WhatsApp to confirm.
+Delivery is free on orders over Rs. 3,000.
+
+## Contact
+
+WhatsApp: +92 301 004 0014

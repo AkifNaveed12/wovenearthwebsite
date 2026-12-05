@@ -2,6 +2,7 @@
 
 import { useState, useCallback, useRef, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Search, User, Heart, ShoppingBag } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { navigationItems } from "@/config/navigation";
@@ -83,15 +84,10 @@ export function DesktopNavigation() {
       aria-label="Main navigation"
       className="relative hidden lg:flex h-[var(--header-height)] items-center"
     >
-      {/* ── Brand wordmark ───────────────────────────── */}
+      {/* ── Brand logo ───────────────────────────────── */}
       <div className="flex-shrink-0 mr-10">
-        <Link
-          href="/"
-          aria-label={`${siteConfig.name} — home`}
-          className="text-xl font-bold tracking-[0.18em] text-[var(--color-text-primary)] hover:opacity-80 transition-opacity duration-150"
-        >
-          {siteConfig.name}
-          {/* PROVISIONAL: Replace with <Image> once official logo SVG is supplied */}
+        <Link href="/" aria-label={`${siteConfig.name} — home`} className="block hover:opacity-80 transition-opacity duration-150">
+          <Image src="/logo.png" alt={siteConfig.name} height={48} width={48} className="object-contain" style={{ mixBlendMode: "multiply" }} priority />
         </Link>
       </div>
 

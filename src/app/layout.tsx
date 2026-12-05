@@ -21,15 +21,56 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
   title: {
     default: `${siteConfig.name} — Contemporary Women's Wear`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  /**
-   * PROVISIONAL: metadataBase, OG images, and social meta should be
-   * configured once domain and brand assets are confirmed.
-   */
+  keywords: [
+    "women's fashion Pakistan",
+    "kurtis",
+    "embroidered suits",
+    "2 piece suits",
+    "3 piece suits",
+    "khaddar",
+    "cotton lawn",
+    "Pakistani women's wear",
+    "wovenearth",
+  ],
+  authors: [{ name: "Wovenearth" }],
+  creator: "Wovenearth",
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    title: `${siteConfig.name} — Contemporary Women's Wear`,
+    description: siteConfig.description,
+    images: [
+      {
+        url: "/images/Original-images/5_look_original_product_images_set/04_maroon_cream/01_hero_editorial.jpg",
+        width: 1200,
+        height: 800,
+        alt: "Wovenearth — Contemporary Women's Wear",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.name} — Contemporary Women's Wear`,
+    description: siteConfig.description,
+    images: ["/images/Original-images/5_look_original_product_images_set/04_maroon_cream/01_hero_editorial.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+  },
+  icons: {
+    icon: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({
