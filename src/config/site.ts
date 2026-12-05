@@ -30,7 +30,7 @@ export const siteConfig = {
     },
   },
   // UPDATE THIS: WhatsApp number in international format without + or spaces
-  whatsappNumber: "923021437012",
+  whatsappNumber: "923140651201",
 
   paymentAccounts: {
     easypaisa:  { label: "Easypaisa",   number: "0300-0000000" },
