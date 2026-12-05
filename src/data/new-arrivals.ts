@@ -1,0 +1,51 @@
+/**
+ * New In section — homepage category cards.
+ * PROVISIONAL: labels and hrefs need client confirmation.
+ */
+
+export type NewArrivalCard = {
+  image: string;
+  alt: string;
+  label: string;
+  href: string;
+  /** focal point for object-position, e.g. "50% 20%" */
+  focal?: string;
+};
+
+export const newArrivalCards: NewArrivalCard[] = [
+  {
+    image: "/images/campaigns/pexels-khezez-23490256.jpg",
+    alt: "Model in grey suit with sheer dupatta — new arrivals",
+    label: "New Arrivals",
+    href: "/new-arrivals",
+    focal: "50% 20%",
+  },
+  {
+    image: "/images/campaigns/pexels-dhanno-20777205.jpg",
+    alt: "Two models in embroidered pink 2-piece suit and rust kurti",
+    label: "2-Piece Suits",
+    href: "/collections/two-piece-suits",
+    focal: "50% 15%",
+  },
+  {
+    image: "/images/campaigns/pexels-fahadputhawala-33335070.jpg",
+    alt: "Model in dark printed kurti at a heritage archway",
+    label: "Kurtis",
+    href: "/collections/kurtis",
+    focal: "50% 10%",
+  },
+  {
+    image: "/images/campaigns/pexels-divyam-arora-260498068-31310996.jpg",
+    alt: "Model in floral printed kurti against a saffron wall",
+    label: "Printed",
+    href: "/collections/printed-kurtis",
+    focal: "60% 15%",
+  },
+  {
+    image: "/images/campaigns/pexels-montage-art-media-3910955-6705270.jpg",
+    alt: "Model in embroidered white kurti in a garden setting",
+    label: "Embroidered",
+    href: "/collections/embroidered-kurtis",
+    focal: "50% 10%",
+  },
+];

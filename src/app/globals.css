@@ -1,26 +1,166 @@
 @import "tailwindcss";
 
+/* ─────────────────────────────────────────────
+   Copperz Design Tokens
+   These are intentionally provisional. Replace
+   with approved brand palette once received.
+   ───────────────────────────────────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Surfaces */
+  --color-background: #ffffff;
+  --color-surface-muted: #f7f7f5;
+  --color-surface-subtle: #f1f1ee;
+
+  /* Typography */
+  --color-text-primary: #171717;
+  --color-text-secondary: #686868;
+
+  /* Borders */
+  --color-border-subtle: #e7e7e3;
+
+  /* Accent — provisional warm tone, confirm with client */
+  --color-accent: #8b6f5a;
+
+  /* Announcement bar — provisional, confirm with client */
+  --color-announcement-bg: #e8d9d9;
+  --color-announcement-text: #3a2a2a;
+
+  /* Layout */
+  --header-height: 64px;
+  --announcement-height: 36px;
+  --content-max-width: 1440px;
+  --content-padding: clamp(1rem, 4vw, 3rem);
 }
 
+/* ─────────────────────────────────────────────
+   Tailwind v4 theme extension
+   ───────────────────────────────────────────── */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--color-background);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-surface-subtle: var(--color-surface-subtle);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-border-subtle: var(--color-border-subtle);
+  --color-accent: var(--color-accent);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ─────────────────────────────────────────────
+   Global reset & base
+   ───────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  min-height: 100dvh;
+}
+
+/* ─────────────────────────────────────────────
+   Focus ring — visible, restrained
+   ───────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-text-primary);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ─────────────────────────────────────────────
+   Announcement bar
+   ───────────────────────────────────────────── */
+.announcement-bar {
+  background-color: var(--color-announcement-bg);
+  color: var(--color-announcement-text);
+  height: var(--announcement-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+/* ─────────────────────────────────────────────
+   Site header
+   ───────────────────────────────────────────── */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--color-background);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+/* ─────────────────────────────────────────────
+   Navigation
+   ───────────────────────────────────────────── */
+.nav-link {
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  padding: 4px 0;
+  position: relative;
+  transition: color 180ms ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--color-text-primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 220ms ease;
+}
+
+.nav-link:hover::after,
+.nav-link[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-link::after,
+  .nav-link {
+    transition: none;
+  }
+}
+
+/* ─────────────────────────────────────────────
+   Mega menu panel
+   ───────────────────────────────────────────── */
+.mega-menu-panel {
+  background-color: var(--color-background);
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+/* ─────────────────────────────────────────────
+   Hero section
+   ───────────────────────────────────────────── */
+.hero-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
 }

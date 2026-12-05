@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Copperz — Women's Clothing Storefront
 
-## Getting Started
+Contemporary women's kurtis and two-piece suits.
 
-First, run the development server:
+**Current milestone:** M1 — Announcement bar, navigation, mega-menu, homepage hero.
+
+---
+
+## Quick start
 
 ```bash
+cd copperz-storefront
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Stack
 
-## Learn More
+| Area | Choice |
+|------|--------|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| Animation | Framer Motion (`motion` v14) |
+| Icons | Lucide React |
+| Package manager | npm |
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Useful commands
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run dev       # Development server
+npm run build     # Production build
+npm run lint      # ESLint
+npm start         # Start production server (after build)
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+├── app/           # Next.js App Router — pages and layouts
+├── components/
+│   ├── layout/    # Header, navigation, mega-menu, mobile drawer
+│   ├── home/      # Hero section
+│   └── ui/        # Button and icon-button primitives
+├── config/        # Site and navigation configuration (edit here)
+└── types/         # Shared TypeScript types
+public/
+└── images/        # Local static images
+docs/              # Architecture and design documentation
+```
+
+---
+
+## Configuration
+
+All content editable without touching components:
+
+- **`src/config/site.ts`** — brand name, announcement bar, hero copy
+- **`src/config/navigation.ts`** — nav items, mega-menu groups
+
+---
+
+## Provisional items — requires client confirmation
+
+| Item | Status |
+|------|--------|
+| Official logo | Pending — using text wordmark |
+| Hero photography | Pending — using local SVG placeholder |
+| Brand colours | Provisional warm neutrals |
+| Announcement bar text | Provisional |
+| Navigation subcategories | Provisional |
+| "Sale" nav link | Omitted until confirmed |
+| Domain and metadata | Provisional |
+
+See `docs/03-implementation-plan.md` for full status.
+
+---
+
+## Next milestone
+
+M2: Homepage content sections — featured categories, new arrivals, campaign editorial blocks.
