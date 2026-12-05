@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { MessageCircle, Check } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { useCart } from "@/context/cart-context";
 import { siteConfig } from "@/config/site";
 
@@ -18,7 +18,7 @@ const METHODS: { key: MethodKey; label: string; color: string }[] = [
 ];
 
 export default function CheckoutPage() {
-  const { items, totalPrice, clearCart } = useCart();
+  const { items, totalPrice, clearCart, isHydrated } = useCart();
   const [selected, setSelected] = useState<MethodKey | null>(null);
   const [error, setError] = useState("");
 
@@ -56,6 +56,8 @@ export default function CheckoutPage() {
     const url = `https://wa.me/${siteConfig.whatsappNumber}?text=${buildWhatsAppMessage()}`;
     window.open(url, "_blank", "noopener,noreferrer");
   }
+
+  if (!isHydrated) return null;
 
   if (items.length === 0) {
     return (

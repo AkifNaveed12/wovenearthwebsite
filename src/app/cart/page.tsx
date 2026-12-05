@@ -6,7 +6,9 @@ import { X, Minus, Plus, ShoppingBag } from "lucide-react";
 import { useCart } from "@/context/cart-context";
 
 export default function CartPage() {
-  const { items, totalPrice, removeItem, setQty } = useCart();
+  const { items, totalPrice, removeItem, setQty, isHydrated } = useCart();
+
+  if (!isHydrated) return null;
 
   if (items.length === 0) {
     return (

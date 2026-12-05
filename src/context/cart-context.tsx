@@ -80,6 +80,7 @@ type CartContextValue = {
   totalItems: number;
   totalPrice: number;
   isOpen: boolean;
+  isHydrated: boolean;
   openCart: () => void;
   closeCart: () => void;
   addItem: (item: Omit<CartItem, "qty">) => void;
@@ -93,6 +94,7 @@ const CartContext = createContext<CartContextValue | null>(null);
 export function CartProvider({ children }: { children: React.ReactNode }) {
   const [state, dispatch] = useReducer(reducer, { items: [] });
   const [isOpen, setIsOpen] = useState(false);
+  const [isHydrated, setIsHydrated] = useState(false);
 
   // Hydrate from localStorage once on mount
   useEffect(() => {
@@ -100,6 +102,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       const saved = localStorage.getItem("copperz_cart");
       if (saved) dispatch({ type: "HYDRATE", items: JSON.parse(saved) });
     } catch {}
+    setIsHydrated(true);
   }, []);
 
   // Persist to localStorage on every change
@@ -140,6 +143,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         totalItems,
         totalPrice,
         isOpen,
+        isHydrated,
         openCart: () => setIsOpen(true),
         closeCart: () => setIsOpen(false),
         addItem,
