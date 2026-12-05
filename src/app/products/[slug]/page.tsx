@@ -3,8 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { products } from "@/data/products";
 import { ProductGallery } from "./product-gallery";
-
-const SIZES = ["XS", "S", "M", "L", "XL", "XXL"];
+import { AddToCartSection } from "./add-to-cart-section";
 
 export async function generateStaticParams() {
   return products.map((p) => ({ slug: p.href.replace("/products/", "") }));
@@ -79,36 +78,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             {product.description}
           </p>
 
-          {/* Size selector */}
+          {/* Interactive size selector + cart CTAs */}
           <div className="mb-8">
-            <div className="flex items-baseline justify-between mb-3">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--color-text-primary)]">
-                Select Size
-              </p>
-              <button className="text-[11px] uppercase tracking-[0.14em] text-[var(--color-text-secondary)] underline underline-offset-2 hover:text-[var(--color-text-primary)] transition-colors">
-                Size Guide
-              </button>
-            </div>
-            <div className="grid grid-cols-6 gap-1.5">
-              {SIZES.map((size) => (
-                <button
-                  key={size}
-                  className="border border-[var(--color-border-subtle)] py-2.5 text-[12px] font-medium uppercase tracking-wider text-[var(--color-text-primary)] hover:border-[var(--color-text-primary)] transition-colors duration-150"
-                >
-                  {size}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {/* CTAs */}
-          <div className="flex flex-col gap-3 mb-8">
-            <button className="w-full border border-[var(--color-text-primary)] bg-[var(--color-text-primary)] text-white text-[11.5px] font-semibold uppercase tracking-[0.18em] py-4 hover:bg-transparent hover:text-[var(--color-text-primary)] transition-colors duration-200">
-              Add to Cart
-            </button>
-            <button className="w-full border border-[var(--color-text-primary)] text-[var(--color-text-primary)] text-[11.5px] font-semibold uppercase tracking-[0.18em] py-4 hover:bg-[var(--color-text-primary)] hover:text-white transition-colors duration-200">
-              Buy Now
-            </button>
+            <AddToCartSection
+              productId={product.id}
+              productName={product.name}
+              productPrice={product.price}
+              productImage={product.image}
+            />
           </div>
 
           <div className="border-t border-[var(--color-border-subtle)] mb-6" />

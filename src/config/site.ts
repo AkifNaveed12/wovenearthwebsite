@@ -29,4 +29,14 @@ export const siteConfig = {
       href: "/collections",
     },
   },
+  // UPDATE THIS: WhatsApp number in international format without + or spaces
+  whatsappNumber: "923000000000",
+
+  paymentAccounts: {
+    easypaisa:  { label: "Easypaisa",   number: "0300-0000000" },
+    jazzcash:   { label: "JazzCash",    number: "0300-0000000" },
+    sadapay:    { label: "SadaPay",     number: "0300-0000000" },
+    nayapay:    { label: "NayaPay",     number: "0300-0000000" },
+    bank:       { label: "Bank Account", details: "Bank Name · A/C: 0000000000000 · IBAN: PK00XXXX0000000000000000" },
+  },
 } as const;

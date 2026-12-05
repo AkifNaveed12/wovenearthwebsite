@@ -7,8 +7,9 @@ import { siteConfig } from "@/config/site";
 import { navigationItems } from "@/config/navigation";
 import { MegaMenu } from "./mega-menu";
 import { IconButton } from "@/components/ui/icon-button";
+import { useCart } from "@/context/cart-context";
 
-type UtilPanel = "search" | "account" | "wishlist" | "bag";
+type UtilPanel = "search" | "account" | "wishlist";
 
 const POPULAR_SEARCHES = [
   "Embroidered kurtis",
@@ -20,6 +21,7 @@ const POPULAR_SEARCHES = [
 export function DesktopNavigation() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [openUtil, setOpenUtil] = useState<UtilPanel | null>(null);
+  const { totalItems, openCart } = useCart();
   const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
@@ -159,11 +161,15 @@ export function DesktopNavigation() {
         </IconButton>
         <IconButton
           label="Shopping bag"
-          aria-expanded={openUtil === "bag"}
-          onClick={() => toggleUtil("bag")}
-          className={openUtil === "bag" ? "bg-[var(--color-surface-muted)]" : ""}
+          onClick={openCart}
+          className="relative"
         >
           <ShoppingBag size={18} strokeWidth={1.5} />
+          {totalItems > 0 && (
+            <span className="absolute -top-1 -right-1 min-w-[16px] h-4 flex items-center justify-center rounded-full bg-[var(--color-text-primary)] text-white text-[9px] font-bold leading-none px-0.5">
+              {totalItems > 9 ? "9+" : totalItems}
+            </span>
+          )}
         </IconButton>
       </div>
 
@@ -296,24 +302,6 @@ export function DesktopNavigation() {
             </div>
           )}
 
-          {/* ── Bag panel ── */}
-          {openUtil === "bag" && (
-            <div className="p-5 text-center">
-              <p className="text-[13.5px] font-medium text-[var(--color-text-primary)] mb-1.5">
-                Your bag is empty.
-              </p>
-              <p className="text-[12.5px] text-[var(--color-text-secondary)] mb-5 leading-relaxed">
-                Add items to start your order.
-              </p>
-              <Link
-                href="/collections"
-                onClick={() => setOpenUtil(null)}
-                className="inline-block text-[11.5px] font-medium uppercase tracking-[0.18em] border border-[var(--color-text-primary)] px-6 py-2.5 hover:bg-[var(--color-text-primary)] hover:text-[var(--color-background)] transition-colors duration-150"
-              >
-                Shop All
-              </Link>
-            </div>
-          )}
         </div>
       )}
     </nav>

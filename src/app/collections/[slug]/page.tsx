@@ -2,6 +2,15 @@ import Link from "next/link";
 import Image from "next/image";
 import { products } from "@/data/products";
 
+const COLLECTION_SLUGS = [
+  "kurtis", "two-piece-suits", "three-piece", "printed-kurtis",
+  "embroidered-kurtis", "printed-suits", "embroidered-suits", "casual-kurtis",
+];
+
+export function generateStaticParams() {
+  return COLLECTION_SLUGS.map((slug) => ({ slug }));
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const label = slug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
