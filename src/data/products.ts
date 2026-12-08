@@ -21,7 +21,7 @@ export const products: Product[] = [
     name: "Deep Green & Pink Embroidered 2-Piece",
     fabric: "Khaddar",
     price: 5900,
-    image: `${AME}/Deepgreen-amendment.png`,
+    image: "/images/deepgreen/image (6).png",
     alt: "Deep green khaddar suit with pink embroidery — Wovenearth",
     href: "/products/deep-green-pink-embroidered-2piece",
     description:
