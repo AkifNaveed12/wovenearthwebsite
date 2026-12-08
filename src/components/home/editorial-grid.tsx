@@ -86,26 +86,24 @@ export function EditorialGrid() {
         </div>
       </div>
 
-      {/* Row 3: 2 portrait editorial panels */}
-      <div className="grid grid-cols-2 gap-0.5" style={{ height: "clamp(480px, 60vh, 720px)" }}>
-        <div className="relative overflow-hidden">
+      {/* Row 3: 2 portrait panels — object-contain so full garment is visible */}
+      <div className="grid grid-cols-2 gap-0.5">
+        <div className="relative aspect-[2/3] overflow-hidden bg-white">
           <Image
             src={`${AME}/bottlegreen-2gridsection-amendment.png`}
-            alt="Bottle green embroidered suit editorial — Wovenearth"
+            alt="Bottle green embroidered suit — Wovenearth"
             fill
             sizes="50vw"
-            className="object-cover"
-            style={{ objectPosition: "50% 30%" }}
+            className="object-contain"
           />
         </div>
-        <div className="relative overflow-hidden">
+        <div className="relative aspect-[2/3] overflow-hidden bg-white">
           <Image
             src={`${AME}/navyblue-2gridsection-amendment.png`}
-            alt="Navy blue embroidered suit editorial — Wovenearth"
+            alt="Navy blue embroidered suit — Wovenearth"
             fill
             sizes="50vw"
-            className="object-cover"
-            style={{ objectPosition: "50% 30%" }}
+            className="object-contain"
           />
         </div>
       </div>

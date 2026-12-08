@@ -70,7 +70,7 @@ export function AddToCartSection({ productId, productName, productPrice, product
             <button
               key={size}
               onClick={() => { setSelectedSize(size); setError(""); }}
-              className="py-2.5 text-[12px] font-medium uppercase tracking-wider transition-colors duration-150"
+              className="min-w-[52px] py-2.5 text-[12px] font-medium uppercase tracking-wider transition-colors duration-150 text-center"
               style={{
                 border: selectedSize === size
                   ? "1.5px solid var(--color-text-primary)"

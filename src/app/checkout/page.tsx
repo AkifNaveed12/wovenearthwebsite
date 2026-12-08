@@ -22,7 +22,8 @@ export default function CheckoutPage() {
   const [selected, setSelected] = useState<MethodKey | null>(null);
   const [error, setError] = useState("");
 
-  const delivery = totalPrice >= 3000 ? 0 : 200;
+  const totalQty = items.reduce((sum, i) => sum + i.qty, 0);
+  const delivery = totalQty >= 2 ? 0 : 200;
   const grandTotal = totalPrice + delivery;
 
   function buildWhatsAppMessage() {

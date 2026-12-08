@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     images: [
       {
-        url: "/images/Original-images/5_look_original_product_images_set/04_maroon_cream/01_hero_editorial.jpg",
+        url: "/images/Original-images/hero/brown-suit-hero-image-2.png",
         width: 1200,
         height: 800,
         alt: "Wovenearth — Contemporary Women's Wear",

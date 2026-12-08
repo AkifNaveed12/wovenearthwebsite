@@ -7,6 +7,9 @@ import { useCart } from "@/context/cart-context";
 
 export default function CartPage() {
   const { items, totalPrice, removeItem, setQty, isHydrated } = useCart();
+  const totalQty = items.reduce((sum, i) => sum + i.qty, 0);
+  const delivery = totalQty >= 2 ? 0 : 200;
+  const grandTotal = totalPrice + delivery;
 
   if (!isHydrated) return null;
 
@@ -116,14 +119,14 @@ export default function CartPage() {
               <div className="flex justify-between mb-6 text-[13px]">
                 <span className="text-[var(--color-text-secondary)]">Delivery</span>
                 <span className="text-[var(--color-text-secondary)]">
-                  {totalPrice >= 3000 ? "Free" : "Rs. 200"}
+                  {delivery === 0 ? "Free" : `Rs. ${delivery}`}
                 </span>
               </div>
 
               <div className="border-t border-[var(--color-border-subtle)] pt-4 mb-6 flex justify-between">
                 <span className="text-[13px] font-semibold uppercase tracking-[0.12em]">Total</span>
                 <span className="text-[15px] font-semibold">
-                  Rs. {(totalPrice + (totalPrice >= 3000 ? 0 : 200)).toLocaleString()}
+                  Rs. {grandTotal.toLocaleString()}
                 </span>
               </div>
 
@@ -141,7 +144,7 @@ export default function CartPage() {
               </Link>
 
               <p className="mt-5 text-[11px] text-[var(--color-text-secondary)] text-center leading-relaxed">
-                Free delivery on orders over Rs. 3,000
+                Buy 2 suits for free delivery
               </p>
             </div>
           </div>

@@ -93,9 +93,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
           {/* Delivery strip */}
           <div className="flex flex-col gap-2.5 text-[12.5px] text-[var(--color-text-secondary)]">
-            <p>✓ Free delivery on orders over Rs. 3,000</p>
-            <p>✓ Easy 7-day returns</p>
-            <p>✓ Secure checkout</p>
+            <p>✓ Buy 2 suits for free delivery</p>
+            <p>✓ Delivery in 5–7 days (Lahore: 1–2 days)</p>
+            <p>✓ Secure WhatsApp checkout</p>
           </div>
         </div>
       </div>

@@ -21,7 +21,7 @@ export const products: Product[] = [
     name: "Deep Green & Pink Embroidered 2-Piece",
     fabric: "Khaddar",
     price: 5900,
-    image: `${SET}/01_black_magenta/02_product_card.jpg`,
+    image: `${AME}/Deepgreen-amendment.png`,
     alt: "Deep green khaddar suit with pink embroidery — Wovenearth",
     href: "/products/deep-green-pink-embroidered-2piece",
     description:
@@ -57,7 +57,7 @@ export const products: Product[] = [
     name: "Royal Blue Embroidered 2-Piece",
     fabric: "Khaddar",
     price: 6200,
-    image: `${SET}/03_royal_blue_red/02_product_card.jpg`,
+    image: `${AME}/non-hanger-images/image (1).png`,
     alt: "Royal blue suit with red embroidery — Wovenearth",
     href: "/products/royal-blue-embroidered-2piece",
     description:
@@ -96,7 +96,7 @@ export const products: Product[] = [
     name: "Deep Brown Embroidered 3-Piece",
     fabric: "Khaddar",
     price: 8500,
-    image: `${SET}/05_deep_brown_dupatta/02_product_card.jpg`,
+    image: `${AME}/non-hanger-images/image (2).png`,
     alt: "Deep brown suit with gold embroidery and dupatta — Wovenearth",
     href: "/products/deep-brown-embroidered-3piece",
     description:

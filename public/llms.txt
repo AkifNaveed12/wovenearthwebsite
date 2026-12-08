@@ -10,15 +10,15 @@ and cotton lawn. Every piece is designed for effortless everyday elegance.
 
 ## Products
 
-- Black & Pink Embroidered 2-Piece — Khaddar, Rs. 5,900
+- Deep Green & Pink Embroidered 2-Piece — Khaddar, Rs. 5,900 — Size: M
 - Sage & Red Embroidered 2-Piece — Cotton Lawn, Rs. 5,500
-- Royal Blue Embroidered 2-Piece — Khaddar, Rs. 6,200
-- Maroon & Gold Embroidered 2-Piece — Khaddar, Rs. 6,800
-- Deep Brown Embroidered 3-Piece — Khaddar, Rs. 8,500
+- Royal Blue Embroidered 2-Piece — Khaddar, Rs. 6,200 — Sizes: M, L, XL
+- Dark Blue Embroidered 3-Piece — Khaddar, Rs. 6,800 — Sizes: M, L, XL
+- Deep Brown Embroidered 3-Piece — Khaddar, Rs. 8,500 — Sizes: S, M, L, XL
 
 ## Site Structure
 
-- / — homepage with hero, editorial grid, new arrivals
+- / — homepage with hero slideshow, editorial grid, new arrivals
 - /new-arrivals — latest pieces
 - /collections — full product catalogue
 - /collections/kurtis — kurti range
@@ -28,12 +28,13 @@ and cotton lawn. Every piece is designed for effortless everyday elegance.
 - /cart — shopping bag
 - /checkout — payment via Easypaisa, JazzCash, SadaPay, NayaPay, Bank Transfer + WhatsApp order flow
 
-## Ordering
+## Ordering & Delivery
 
 Orders are placed via WhatsApp. Customers choose a payment method,
 transfer the amount, then share a screenshot in WhatsApp to confirm.
-Delivery is free on orders over Rs. 3,000.
+Delivery takes 5–7 working days across Pakistan (1–2 days within Lahore).
+Buy 2 suits and get free delivery.
 
 ## Contact
 
-WhatsApp: +92 301 004 0014
+WhatsApp: +92 314 0651201
