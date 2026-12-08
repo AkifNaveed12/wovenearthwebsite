@@ -6,40 +6,40 @@ export type NewArrivalCard = {
   focal?: string;
 };
 
-const BASE = "/images/Original-images/5_look_original_product_images_set";
+const NH = "/images/amendment-images/non-hanger-images";
 
 export const newArrivalCards: NewArrivalCard[] = [
   {
-    image: `${BASE}/01_black_magenta/01_hero_editorial.jpg`,
-    alt: "Black khaddar suit with hot pink embroidery — new arrivals",
+    image: `${NH}/image.png`,
+    alt: "New arrival embroidered suit — Wovenearth",
     label: "New Arrivals",
     href: "/new-arrivals",
     focal: "50% 30%",
   },
   {
-    image: `${BASE}/02_sage_red/01_hero_editorial.jpg`,
-    alt: "Sage green suit with red embroidery — 2-piece suits",
+    image: `${NH}/image (1).png`,
+    alt: "Embroidered 2-piece suit — Wovenearth",
     label: "2-Piece Suits",
     href: "/collections/two-piece-suits",
     focal: "50% 30%",
   },
   {
-    image: `${BASE}/03_royal_blue_red/01_hero_editorial.jpg`,
-    alt: "Royal blue suit with red embroidery — kurtis",
+    image: `${NH}/image (2).png`,
+    alt: "Embroidered kurti — Wovenearth",
     label: "Kurtis",
     href: "/collections/kurtis",
     focal: "50% 30%",
   },
   {
-    image: `${BASE}/04_maroon_cream/01_hero_editorial.jpg`,
-    alt: "Maroon suit with gold embroidery — printed collection",
+    image: `${NH}/image (3).png`,
+    alt: "Printed suit — Wovenearth",
     label: "Printed",
     href: "/collections/printed-kurtis",
     focal: "50% 30%",
   },
   {
-    image: `${BASE}/05_deep_brown_dupatta/01_hero_editorial.jpg`,
-    alt: "Deep brown 3-piece suit with gold embroidery and dupatta — embroidered",
+    image: `${NH}/image (4).png`,
+    alt: "Embroidered 3-piece suit — Wovenearth",
     label: "Embroidered",
     href: "/collections/embroidered-kurtis",
     focal: "50% 30%",

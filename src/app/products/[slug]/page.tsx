@@ -85,6 +85,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               productName={product.name}
               productPrice={product.price}
               productImage={product.image}
+              productSizes={product.sizes}
             />
           </div>
 

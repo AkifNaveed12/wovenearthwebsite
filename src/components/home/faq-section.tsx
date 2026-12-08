@@ -6,23 +6,15 @@ import { Plus, Minus } from "lucide-react";
 const FAQS = [
   {
     q: "What is your delivery timeframe?",
-    a: "Standard delivery takes 3–5 working days within Pakistan. Karachi orders may arrive within 1–2 days.",
+    a: "Standard delivery takes 5–7 days. Within Lahore: 1–2 days.",
   },
   {
     q: "Can I return or exchange my order?",
-    a: "We offer a 7-day return and exchange policy. Items must be unworn and unwashed with tags intact. Contact our support team to initiate.",
+    a: "Contact us on WhatsApp for exchange or replacement support.",
   },
   {
     q: "How do I track my order?",
-    a: "Once your order is dispatched you will receive a tracking number via SMS and email to monitor it in real time.",
-  },
-  {
-    q: "Do you offer stitching services?",
-    a: "Yes, we offer stitching on select unstitched fabrics. Add stitching at checkout and provide your measurements.",
-  },
-  {
-    q: "Are your fabrics pre-shrunk?",
-    a: "All cotton fabrics are pre-washed and pre-shrunk. We recommend gentle machine washing in cold water for best results.",
+    a: "Contact us on WhatsApp after purchase to receive your tracking ID.",
   },
 ];
 

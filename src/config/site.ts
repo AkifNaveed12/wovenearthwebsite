@@ -13,7 +13,7 @@ export const siteConfig = {
 
   /** Announcement bar */
   announcement: {
-    text: "Free delivery on orders over Rs. 2,500",
+    text: "Buy 2 suits and get a free delivery",
     linkLabel: "Shop Now",
     linkHref: "/new-arrivals",
   },

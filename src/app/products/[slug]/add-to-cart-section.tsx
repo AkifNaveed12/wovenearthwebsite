@@ -4,16 +4,18 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useCart } from "@/context/cart-context";
 
-const SIZES = ["XS", "S", "M", "L", "XL", "XXL"];
+const DEFAULT_SIZES = ["XS", "S", "M", "L", "XL", "XXL"];
 
 type Props = {
   productId: string;
   productName: string;
   productPrice: number;
   productImage: string;
+  productSizes?: string[];
 };
 
-export function AddToCartSection({ productId, productName, productPrice, productImage }: Props) {
+export function AddToCartSection({ productId, productName, productPrice, productImage, productSizes }: Props) {
+  const SIZES = productSizes ?? DEFAULT_SIZES;
   const [selectedSize, setSelectedSize] = useState<string | null>(null);
   const [error, setError] = useState("");
   const { addItem } = useCart();
@@ -63,7 +65,7 @@ export function AddToCartSection({ productId, productName, productPrice, product
             Size Guide
           </button>
         </div>
-        <div className="grid grid-cols-6 gap-1.5">
+        <div className="flex flex-wrap gap-1.5">
           {SIZES.map((size) => (
             <button
               key={size}

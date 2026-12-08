@@ -3,26 +3,26 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const BASE = "/images/Original-images/5_look_original_product_images_set";
+const AME = "/images/amendment-images";
 
 const PORTRAIT_COLS = [
   {
-    src: `${BASE}/01_black_magenta/01_hero_editorial.jpg`,
-    alt: "Black khaddar suit with hot pink embroidery — Copperz",
+    src: `${AME}/Deepgreen-amendment.png`,
+    alt: "Deep green embroidered suit — Wovenearth",
     label: "Kurtis",
     href: "/collections/kurtis",
     focal: "50% 30%",
   },
   {
-    src: `${BASE}/04_maroon_cream/01_hero_editorial.jpg`,
-    alt: "Maroon suit with gold embroidery — Copperz",
+    src: `${AME}/Darkblue-amendment.png`,
+    alt: "Dark blue embroidered suit — Wovenearth",
     label: "Embroidered",
-    href: "/collections/embroidered",
+    href: "/collections/embroidered-suits",
     focal: "50% 30%",
   },
   {
-    src: `${BASE}/05_deep_brown_dupatta/01_hero_editorial.jpg`,
-    alt: "Deep brown 3-piece suit with gold embroidery and dupatta — Copperz",
+    src: `${AME}/bottlegreen-amendment.png`,
+    alt: "Bottle green embroidered suit — Wovenearth",
     label: "3-Piece Sets",
     href: "/collections/three-piece",
     focal: "50% 30%",
@@ -32,19 +32,19 @@ const PORTRAIT_COLS = [
 export function EditorialGrid() {
   return (
     <section aria-label="Editorial collection grid">
-      {/* Row 1: 3 portrait columns */}
+      {/* Row 1: 3 portrait columns — 3rd goes full-width on mobile */}
       <div className="grid grid-cols-2 md:grid-cols-3 gap-0.5">
-        {PORTRAIT_COLS.map((col) => (
+        {PORTRAIT_COLS.map((col, i) => (
           <Link
             key={col.href}
             href={col.href}
-            className="group relative block aspect-[2/3] overflow-hidden bg-[var(--color-surface-muted)]"
+            className={`group relative block aspect-[2/3] overflow-hidden bg-[var(--color-surface-muted)]${i === 2 ? " col-span-2 md:col-span-1" : ""}`}
           >
             <Image
               src={col.src}
               alt={col.alt}
               fill
-              sizes="(max-width: 768px) 50vw, 33vw"
+              sizes={i === 2 ? "(max-width: 768px) 100vw, 33vw" : "(max-width: 768px) 50vw, 33vw"}
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
               style={{ objectPosition: col.focal }}
             />
@@ -90,8 +90,8 @@ export function EditorialGrid() {
       <div className="grid grid-cols-2 gap-0.5" style={{ height: "clamp(480px, 60vh, 720px)" }}>
         <div className="relative overflow-hidden">
           <Image
-            src={`${BASE}/02_sage_red/01_hero_editorial.jpg`}
-            alt="Sage green suit with red embroidery — Copperz"
+            src={`${AME}/bottlegreen-2gridsection-amendment.png`}
+            alt="Bottle green embroidered suit editorial — Wovenearth"
             fill
             sizes="50vw"
             className="object-cover"
@@ -100,8 +100,8 @@ export function EditorialGrid() {
         </div>
         <div className="relative overflow-hidden">
           <Image
-            src={`${BASE}/03_royal_blue_red/01_hero_editorial.jpg`}
-            alt="Royal blue suit with red embroidery — Copperz"
+            src={`${AME}/navyblue-2gridsection-amendment.png`}
+            alt="Navy blue embroidered suit editorial — Wovenearth"
             fill
             sizes="50vw"
             className="object-cover"

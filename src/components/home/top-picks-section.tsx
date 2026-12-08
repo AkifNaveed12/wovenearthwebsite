@@ -24,7 +24,7 @@ export function TopPicksSection() {
         </h2>
       </div>
 
-      <div className="relative w-full aspect-[4/3] md:aspect-[21/9] overflow-hidden">
+      <div className="relative w-full aspect-[4/3] md:aspect-[16/9] overflow-hidden">
         <Image
           src="/images/Original-images/description-page-main-images/brown-suit-description-page-main-image.png"
           alt="Model in maroon embroidered suit in garden setting — Copperz top picks"

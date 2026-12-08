@@ -4,12 +4,12 @@ const SERVICES = [
   {
     Icon: Truck,
     title: "Free Shipping",
-    desc: "Free delivery on orders over Rs. 2,500",
+    desc: "Buy 2 suits and get a free delivery",
   },
   {
     Icon: MapPin,
     title: "Track Your Order",
-    desc: "Real-time tracking from dispatch to door",
+    desc: "Contact on WhatsApp after purchase to receive tracking ID",
   },
   {
     Icon: Headphones,

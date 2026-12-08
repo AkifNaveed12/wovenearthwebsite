@@ -8,7 +8,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 const SLIDES = [
   {
     src: "/images/Original-images/hero/brown-suit-hero-image-2.png",
-    alt: "Model in deep brown embroidered 3-piece suit at golden hour — Copperz",
+    alt: "Model in deep brown embroidered 3-piece suit at golden hour — Wovenearth",
     focal: "50% 20%",
     eyebrow: "THE NEW EDIT",
     heading: "Elegance\nat golden hour.",
@@ -16,17 +16,17 @@ const SLIDES = [
     cta: { label: "Shop Now", href: "/collections" },
   },
   {
-    src: "/images/Original-images/hero/brown-suit-hero-image.png",
-    alt: "Model in maroon embroidered suit with dupatta by the river — Copperz",
+    src: "/images/Original-images/hero/brown-suit-hero-image.jpeg",
+    alt: "Model in embroidered suit with dupatta — Wovenearth",
     focal: "50% 15%",
     eyebrow: "SIGNATURE COLLECTION",
-    heading: "Every stitch,\na story.",
+    heading: "Every\nstitch,\na story.",
     sub: "Rich embroidery on premium khaddar — occasion wear that endures.",
     cta: { label: "Explore Collection", href: "/collections" },
   },
   {
     src: "/images/Original-images/hero/dark-green-suit-image.png",
-    alt: "Model in black khaddar suit with hot pink embroidery — Copperz",
+    alt: "Model in black khaddar suit with hot pink embroidery — Wovenearth",
     focal: "50% 10%",
     eyebrow: "BOLD CLASSICS",
     heading: "Black,\nbut make it art.",
@@ -35,12 +35,21 @@ const SLIDES = [
   },
   {
     src: "/images/Original-images/description-page-main-images/blue-suit-description-page-main-image.png",
-    alt: "Model in royal blue embroidered wide-leg co-ord — Copperz",
+    alt: "Model in royal blue embroidered wide-leg co-ord — Wovenearth",
     focal: "50% 10%",
     eyebrow: "FESTIVE EDIT",
     heading: "Colour that\ncommands a room.",
     sub: "Royal blue wide-leg co-ord with vivid red embroidery — festive dressing, elevated.",
     cta: { label: "Shop New Arrivals", href: "/new-arrivals" },
+  },
+  {
+    src: "/images/amendment-images/darkblue-heroaddon.png",
+    alt: "Dark blue embroidered 3-piece suit — Wovenearth",
+    focal: "50% 20%",
+    eyebrow: "NEW ARRIVAL",
+    heading: "Deep blue,\ncrafted to last.",
+    sub: "Three-piece khaddar in midnight blue with intricate embroidery — the season's statement suit.",
+    cta: { label: "Shop Now", href: "/collections" },
   },
 ];
 
