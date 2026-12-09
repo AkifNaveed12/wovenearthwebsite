@@ -47,6 +47,15 @@
 }
 
 /* ─────────────────────────────────────────────
+   Hero slideshow: per-slide responsive focal point
+   ───────────────────────────────────────────── */
+@media (min-width: 768px) {
+  .hero-focal-md {
+    object-position: var(--focal-md) !important;
+  }
+}
+
+/* ─────────────────────────────────────────────
    Global reset & base
    ───────────────────────────────────────────── */
 *,

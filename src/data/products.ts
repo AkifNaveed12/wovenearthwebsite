@@ -57,7 +57,7 @@ export const products: Product[] = [
     name: "Royal Blue Embroidered 2-Piece",
     fabric: "Khaddar",
     price: 6200,
-    image: `${AME}/non-hanger-images/image (1).png`,
+    image: "/images/Original-images/product-card-image/blue-suit-product-card-image.png",
     alt: "Royal blue suit with red embroidery — Wovenearth",
     href: "/products/royal-blue-embroidered-2piece",
     description:

@@ -19,6 +19,7 @@ const SLIDES = [
     src: "/images/Original-images/hero/brown-suit-hero-image.jpeg",
     alt: "Model in embroidered suit with dupatta — Wovenearth",
     focal: "50% 15%",
+    focalMd: "50% 72%",
     eyebrow: "SIGNATURE COLLECTION",
     heading: "Every\nstitch,\na story.",
     sub: "Rich embroidery on premium khaddar — occasion wear that endures.",
@@ -104,8 +105,11 @@ export function HeroSlideshow() {
               fill
               priority={i === 0}
               sizes="100vw"
-              className="object-cover"
-              style={{ objectPosition: slide.focal }}
+              className={`object-cover${slide.focalMd ? " hero-focal-md" : ""}`}
+              style={{
+                objectPosition: slide.focal,
+                ...(slide.focalMd ? { "--focal-md": slide.focalMd } as React.CSSProperties : {}),
+              }}
             />
             {/* gradient left-to-right so text is readable */}
             <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/20 to-transparent" />
